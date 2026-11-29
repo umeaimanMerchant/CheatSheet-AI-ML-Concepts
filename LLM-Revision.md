@@ -149,7 +149,6 @@ LLM APIs commonly accept a list of messages.
 | Role | Purpose |
 |---|---|
 | System | Defines overall behavior and constraints |
-| Developer | Provides application-level instructions |
 | User | Contains the user's request |
 | Assistant | Contains model responses |
 | Tool | Contains tool execution results |
